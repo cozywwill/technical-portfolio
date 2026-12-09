@@ -45,6 +45,13 @@ I assessed network exposure, suspicious traffic and web application access contr
 
 *Burp Suite Proxy during the MovieScope access control assessment. The screenshot is cropped to the toolbar.*
 
+**CVSS v3.1 base score:** 4.3 (Medium)  
+**Vector:** `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N`
+
+I scored the observed disclosure as Low confidentiality impact. The test required a standard account and demonstrated access to another user's profile. I observed no changes to records or interruption of service.
+
+![FIRST CVSS v3.1 calculator showing a 4.3 Medium base score and the full vector](images/idor-cvss-calculator.webp)
+
 ## Recommended remediation
 
 - Enforce server-side authorisation for each profile request and verify that users can only access records they are permitted to view.
