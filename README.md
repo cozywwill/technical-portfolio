@@ -1,6 +1,26 @@
-# Technical Projects
+# 👋 Technical Projects Portfolio
 
-## IT Help Desk & Support
+### IT Support | System Administration | Cybersecurity
+### Cybersecurity | IT Support | System Administration 
+
+Welcome to my technical portfolio!
+
+I'm an aspiring Cybersecurity professional transitioning from a background in Graphic Design, with a strong interest in cloud security, networking, and security operations.
+
+This portfolio showcases practical labs, technical projects, and independent learning focused on developing hands-on IT skills.
+
+---
+
+## 🧑‍💻 About This Portfolio
+
+My projects are organised into two main areas:
+
+- **IT Help Desk & Support:** Ticket management, user administration, troubleshooting, and IT service management.
+- **Cybersecurity:** Network reconnaissance, vulnerability assessment, security testing, and traffic analysis.
+
+Each project includes technical documentation, tools used, practical activities, and supporting evidence.
+
+---
 
 | Project | Technologies | Description |
 | --- | --- | --- |
@@ -20,5 +40,50 @@
 | Web Application Security | Burp Suite | Web application security testing in authorised labs. |
 | Network Traffic Analysis | Wireshark | Packet analysis and investigation of network activity. |
 
-Project names link to documentation where it is available.
-# technical-portfolio
+*Individual project documentation will be added as projects are completed.*
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+### Operating Systems
+Windows 10/11 · Windows Server · Linux · macOS
+
+### IT Support & Administration
+Spiceworks · Active Directory · Microsoft 365 · Ticket Management
+
+### Networking & Security
+TCP/IP · DNS · DHCP · Nmap · Wireshark · Greenbone · Burp Suite
+
+### Coding
+Python
+
+### Documentation
+GitHub · Markdown · Technical Reports · Incident Documentation
+
+---
+
+## 🎯 Professional Development
+
+Through these projects, I am developing practical experience in:
+
+- IT support and service desk operations.
+- User account and access management.
+- Networking and troubleshooting.
+- Security assessment and vulnerability identification.
+- Technical documentation and problem-solving.
+
+My goal is to continue building practical technical skills and pursue opportunities in IT Support and cybersecurity.
+
+---
+
+## 📬 Connect
+
+**GitHub:** [cozywwill](https://github.com/cozywwill)
+
+**LinkedIn:** [linkedin](https://www.linkedin.com/in/wlsonlie/)
+
+---
+
+*This portfolio is updated as new labs and technical projects are completed.*
+This educational case study summarises the assessment findings. The original dataset and screenshots are outside the scope of this write-up.
