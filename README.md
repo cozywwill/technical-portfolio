@@ -36,6 +36,7 @@ Each project includes technical documentation, tools used, practical activities,
 | [Windows Logon Investigation](splunk-windows-logon-investigation/) | Splunk, Windows Security logs | Correlated failed and successful logons to investigate possible password guessing. |
 | [Hash Identifier](https://github.com/cozywwill/hash-identifier) | Python | Validates hexadecimal input and suggests possible hash types based on length. |
 | [Network and Web Application Security Assessment](network-and-web-security-assessment/) | Nmap, Greenbone, Wireshark, Burp Suite | Assessed network exposure, analysed suspicious ARP traffic, and identified a web application access control weakness in an authorised lab. |
+
 *Individual project documentation will be added as projects are completed.*
 
 ---
