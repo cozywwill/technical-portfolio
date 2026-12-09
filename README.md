@@ -25,7 +25,7 @@ Each project includes technical documentation, tools used, practical activities,
 | Project | Technologies | Description |
 | --- | --- | --- |
 | [Spiceworks Ticketing Lab](https://github.com/cozywwill/Ticketing-Support-Lab) | Spiceworks | Set up a help desk and practised logging, prioritising, documenting and escalating simulated tickets. |
-| Active Directory Lab | Windows Server, AD DS | User account administration and password and lockout policies. |
+| [Active Directory Hardening Lab](active-directory-hardening-lab/) | Windows Server 2022, AD DS, Group Policy | Simulated account recovery and configured account lockout, restricted Remote Desktop access, and logon auditing. |
 | IT Troubleshooting Lab | Windows, networking | Common desktop, software and network issues. |
 | Microsoft 365 Admin Lab | Microsoft 365 | User, licence and access management. |
 
