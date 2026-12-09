@@ -20,6 +20,46 @@ I used Splunk to investigate suspicious authentication activity on a Windows ser
 
 The repeated attempts were consistent with possible password guessing. The successful Administrator logons made the final cluster worth investigating further. The available evidence left the origin of the activity and whether the successful logons were authorised unresolved.
 
+## Evidence from the assessment report
+
+### Failed logon bursts
+
+![Failed logon counts by target account across the four bursts.](images/failed-logons-by-account.png)
+
+*Failed logon counts by target account across the four bursts.*
+
+![Caller process, process ID and failure reasons for the four bursts.](images/caller-process-and-failure-reasons.png)
+
+*Caller process, process ID and failure reasons for the four bursts.*
+
+![Expanded failed logon record (Event ID 4625) at 22:53:42.](images/event-4625-failed-logon.png)
+
+*Expanded failed logon record (Event ID 4625) at 22:53:42.*
+
+### Administrator session at 22:53:42
+
+![Successful Administrator logon (Event ID 4624).](images/event-4624-successful-logon.png)
+
+*Successful Administrator logon (Event ID 4624).*
+
+![Special privileges assigned to the session (Event ID 4672), correlated by Logon ID.](images/event-4672-special-privileges.png)
+
+*Special privileges assigned to the session (Event ID 4672), correlated by Logon ID.*
+
+![Explicit Administrator credential use targeting localhost (Event ID 4648).](images/event-4648-explicit-credentials.png)
+
+*Explicit Administrator credential use targeting localhost (Event ID 4648).*
+
+### Splunk detection test
+
+![Correlation search grouping Windows logons by minute, host and target account.](images/correlation-search.png)
+
+*Correlation search grouping Windows logons by minute, host and target account.*
+
+![Test results for the Splunk correlation search.](images/correlation-search-results.png)
+
+*Test results for the Splunk correlation search.*
+
 ## Recommended follow-up
 
 - Match the logon IDs and review logon types, source fields and process context to see which events belong to the same session.
@@ -31,4 +71,4 @@ The repeated attempts were consistent with possible password guessing. The succe
 
 Splunk search and filtering, Windows Security log analysis, event correlation, timeline development and incident reporting.
 
-This educational case study summarises the assessment findings. The original dataset and screenshots are outside the scope of this write-up.
+This educational case study summarises the assessment findings. The original dataset is omitted.
